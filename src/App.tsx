@@ -363,7 +363,7 @@ function QuizPanel({
     return (
       <div className="quiz-panel">
         <div className="details-empty quiz-empty">
-          <div className="om-symbol spin">Om</div>
+          <div className="om-symbol spin">ॐ</div>
           <p>Loading quiz...</p>
         </div>
       </div>
@@ -618,7 +618,7 @@ function App() {
 
             {listLoading ? (
               <div className="grid-loading">
-                <div className="om-symbol spin">Om</div>
+                <div className="om-symbol spin">ॐ</div>
               </div>
             ) : (
               <div className="grid">
